@@ -1,3 +1,4 @@
 Welcome to the asteroid.js wiki!
-Atualmente o jogo está em processo de desenvolvimento, você pode acompanhar, testar e deixar sua opnião neste link:
+
+The game is currently under development, you can follow, test and leave your opinion at this link:
 https://zzjunior.github.io/asteroid.js
